@@ -1,0 +1,9 @@
+Thư mục này dùng để lưu trữ các ảnh chụp màn hình minh chứng của bạn.
+Hãy chụp ảnh và lưu vào đây với các tên file sau:
+1. s3_bucket.png
+2. sns_subscription.png
+3. macie_job.png
+4. macie_findings.png
+5. email_alert.png
+
+Sau khi lưu đúng tên file, các ảnh này sẽ tự động hiển thị trong báo cáo EVIDENCE.md của bạn.
